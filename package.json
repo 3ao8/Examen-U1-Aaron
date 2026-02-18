@@ -1,0 +1,23 @@
+{
+  "name": "examen-u1-aaron",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/3ao8/Examen-U1-Aaron.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/3ao8/Examen-U1-Aaron/issues"
+  },
+  "homepage": "https://github.com/3ao8/Examen-U1-Aaron#readme",
+  "dependencies": {
+    "tsx": "^4.21.0"
+  }
+}
